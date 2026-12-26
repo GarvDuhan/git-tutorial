@@ -8,3 +8,6 @@ print("4. Add Menubar")
 def add_task():
     task = input("Enter task: ")
     print(f"Task added: {task}")
+
+def view_tasks():
+    print("Displaying all tasks...")
